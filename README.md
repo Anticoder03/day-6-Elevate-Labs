@@ -53,8 +53,10 @@ contact-form/
 ## ⚙️ Setup & Usage
 1. Clone the repository:
    ```bash
-   git clone https://github.com/<your-username>/contact-form.git
-````
+   git clone https://github.com/Anticoder03/day-6-Elevate-Labs.git
+   ```
+   
+
 
 2. Open `index.html` in your browser.
 3. Try submitting the form with:
@@ -86,8 +88,6 @@ contact-form/
 
 This project is open-source and free to use. ✌️
 
----
 
-💡 **Tip**: If you want real-time validation (errors shown while typing), you can enhance the JS by listening to `input` events.
 
 
