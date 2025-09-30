@@ -35,9 +35,9 @@ No actual backend is connected – just a front-end demo with validation and a s
 ```
 
 contact-form/
-│── index.html    # Main form with embedded CSS & JS
-│── README.md     # Project documentation
-
+│── index.html # Main form with embedded CSS
+│── script.js # Validation logic (email regex, error handling, success msg)
+│── README.md # Project documentation
 ````
 
 ---
